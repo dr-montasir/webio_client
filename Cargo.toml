@@ -1,0 +1,28 @@
+[package]
+name = "webio_client"
+version = "0.8.0-alpha"
+authors = ["Montasir Mirghani <montasir@webio.tech>"]
+edition = "2024"
+description = "High-performance HTTP client for the WebIO framework, leveraging ureq and serde_json."
+license = "MIT"
+homepage = "https://github.com/dr-montasir/webio_client"
+repository = "https://github.com/dr-montasir/webio_client"
+readme = "README.md"
+keywords = ["web", "framework", "webio", "client", "http"]
+categories = ["web-programming::http-client", "encoding", "parser-implementations"]
+
+exclude = [
+    ".github/**",
+    "examples/**",
+    "tests/**",
+    "Cargo.lock",
+    "dev.md"
+]
+
+[lib]
+name = "webio_client"
+path = "src/lib.rs"
+
+[dependencies]
+serde_json = "1.0.149"
+ureq = "3.2.0"
